@@ -37,6 +37,10 @@ sections:
     content:
       title: Story
       text: |
+        - **2026 · Big Data Conference Europe** — I attended Big Data Conference Europe 2026.
+
+        - **2026 · EuroPython** — I attended EuroPython 2026.
+
         - **2026 · Coderful** — I attended Coderful Conference.
 
         - **2026 · Immobiliare.it** — I work across the full data engineering lifecycle, from ingestion to serving in production. I maintain and extend pipelines, develop backend components and internal APIs, and contribute to research and development.
